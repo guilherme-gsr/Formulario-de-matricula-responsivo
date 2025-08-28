@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schoolbell&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/index.css" />
+    <title>Formulario de matricula responsivo</title>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="only-mobile">
+        <div class="container">
+          <img src="./assets/Illustration.png" alt="" />
+        </div>
+      </div>
+
+      <div class="container">
+        
+        <form action="get" class="grid gap-3">
+          <header class="grid gap gap-1.5">
+            <div class="flex items-center gap-0.5">
+              <img src="./assets/interface-icons/arrow-left-02.svg" alt="" />
+              <span>Voltar</span>
+            </div>
+
+            <div class="grid gap-0.5">
+              <h2>Formulário de matrícula</h2>
+              <p>
+                Preencha os dados abaixo para matricular seu filho na escola de
+                educação infantil Estrelas do Amanhã.
+              </p>
+            </div>
+          </header>
+
+          <section id="kid-information" class="grid gap-1.25">
+            <h3>Informações da criança</h3>
+
+            <div class="form-control grid gap-0.25">
+              <label for="nome">Nome</label>
+              <input
+                type="text"
+                placeholder="Qual o nome da criança?"
+                id="nome"
+              />
+              <small class="error-message gap-0.25">
+                <img src="./assets/interface-icons/error.svg" alt="" />
+                <p>Error message</p></small
+              >
+            </div>
+
+            <div class="form-control form-date grid gap-0.25">
+              <label for="date">Data de nascimento</label>
+              <input type="date" placeholder="06/05/2019" id="date" />
+              <small class="error-message gap-0.25">
+                <img src="./assets/interface-icons/error.svg" alt="" />
+                <p>Error message</p></small
+              >
+            </div>
+
+            <div class="selection-field grid gap-0.25">
+              <label for="sexo">Sexo</label>
+              <select name="sexo" id="sexo" aria-placeholder="teste">
+                <option value="option" selected>Option</option>
+                <option value="masculino">masculino</option>
+                <option value="feminino">feminino</option>
+              </select>
+            </div>
+
+            <div class="form-control grid gap-0.25">
+              <label for="info-medicas">Informações médicas</label>
+              <textarea
+                name="textarea"
+                id="info-medicas"
+                placeholder="Exemplo: Ela tem alergia a glúten"
+              ></textarea>
+            </div>
+
+            <div class="form-control form-file grid gap-0.25">
+              <p>Certidão de nascimento</p>
+              <label for="file">
+                <input type="file" id="file" />
+                <div class="grid gap-0.5">
+                  <div class="img"></div>
+                  <h4>Clique aqui para selecionar arquivos</h4>
+                </div>
+              </label>
+            </div>
+          </section>
+
+          <section class="address grid gap-1.25">
+            <h3>Endereço residencial</h3>
+            <div class="form-control grid gap-0.25">
+              <label for="cep">CEP</label>
+              <input type="number" placeholder="Qual o CEP" id="cep" />
+            </div>
+
+            <div class="form-control grid gap-0.25">
+              <label for="cep">Rua</label>
+              <input
+                type="text"
+                placeholder="Rua das Flores"
+                id="rua"
+                disabled
+              />
+            </div>
+
+            <div class="form-control grid gap-0.25">
+              <label for="numero">Número</label>
+              <input
+                type="number"
+                placeholder="Qual o número da casa"
+                id="numero"
+              />
+            </div>
+
+            <div class="form-control grid gap-0.25">
+              <label for="cidade">Cidade</label>
+              <input type="text" placeholder="São Paulo" id="cidade" disabled />
+            </div>
+
+            <div class="form-control grid gap-0.25">
+              <label for="estado">Estado</label>
+              <input type="text" placeholder="SP" id="estado" disabled />
+            </div>
+          </section>
+
+          <section class="legal-guardian grid gap-1.25">
+            <h3>Informações do responsável</h3>
+
+            <div class="form-control grid gap-0.25">
+              <label for="guardian">Nome do responsável</label>
+              <input
+                type="text"
+                placeholder="Qual o nome do responsável"
+                id="guardian"
+              />
+              <label for="guardian"
+                >Principal responsável legal e contato de emergência</label
+              >
+            </div>
+
+            <div class="form-control grid gap-0.25">
+              <label for="telefone">Telefone</label>
+              <input
+                type="number"
+                placeholder="Qual o telefone para contato"
+                id="nome"
+              />
+            </div>
+
+            <div class="form-control grid gap-0.25">
+              <label for="email">Email</label>
+              <input type="email" placeholder="Digite seu email" id="email" />
+              <small class="error-message gap-0.25">
+                <img src="./assets/interface-icons/error.svg" alt="" />
+                <p>Insira um e-mail válido</p></small
+              >
+            </div>
+          </section>
+
+          <section class="registration grid gap-1.25">
+            <h3>Opções de matrícula</h3>
+
+            <p>Selecione o turno de estudo</p>
+
+            <div class="radio-card flex row gap-1">
+              <div class="card-radio">
+                <label for="manha">
+                  <input type="radio" id="manha" name="teste" />
+                  <div>
+                    <img
+                      src="./assets/ilustration-icons/sun-cloud-02.svg"
+                      alt=""
+                    />
+                    <p>Manhã</p>
+                    <span class="radio-custom"></span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="card-radio">
+                <label for="tarde">
+                  <input type="radio" id="tarde" name="teste" />
+                  <div>
+                    <img src="./assets/ilustration-icons/sun-02.svg" alt="" />
+                    <p>Tarde</p>
+                    <span class="radio-custom"></span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <p>Em qual esporte você gostaria de inscrever seu filho?</p>
+
+            <div class="checkbox-sports even-columns gap-1">
+
+              <div class="card-checkbox">
+                <label for="futebol">
+                  <input type="checkbox" id="futebol" name="sports" />
+                  <div>
+                    <img
+                      src="./assets/ilustration-icons/football.svg"
+                      alt=""
+                    />
+                    <p>Futebol</p>
+                    <span class="checkbox-custom"></span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="card-checkbox">
+                <label for="basquete">
+                  <input type="checkbox" id="basquete" name="sports" />
+                  <div>
+                    <img
+                      src="./assets/ilustration-icons/basketball-02.svg"
+                      alt=""
+                    />
+                    <p>Basquete</p>
+                    <span class="checkbox-custom"></span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="card-checkbox">
+                <label for="natacao">
+                  <input type="checkbox" id="natacao" name="sports" />
+                  <div>
+                    <img
+                      src="./assets/ilustration-icons/swimming.svg"
+                      alt=""
+                    />
+                    <p>Natação</p>
+                    <span class="checkbox-custom"></span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="card-checkbox">
+                <label for="yoga">
+                  <input type="checkbox" id="yoga" name="sports" />
+                  <div>
+                    <img
+                      src="./assets/ilustration-icons/yoga-02.svg"
+                      alt=""
+                    />
+                    <p>Yoga</p>
+                    <span class="checkbox-custom"></span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="card-checkbox">
+                <label for="volley">
+                  <input type="checkbox" id="volley" name="sports" />
+                  <div>
+                    <img
+                      src="./assets/ilustration-icons/volleyball.svg"
+                      alt=""
+                    />
+                    <p>Volley</p>
+                    <span class="checkbox-custom"></span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="card-checkbox">
+                <label for="box">
+                  <input type="checkbox" id="box" name="sports" />
+                  <div>
+                    <img
+                      src="./assets/ilustration-icons/boxing-glove-01.svg"
+                      alt=""
+                    />
+                    <p>Box</p>
+                    <span class="checkbox-custom"></span>
+                  </div>
+                </label>
+              </div>
+
+            
+
+             
+
+
+            </div>
+
+          </section>
+
+          <section class="terms">
+            
+            <div class="checkbox-terms">
+              
+                <div class="flex gap-0.5 testehttp://192.168.100.44:5500/index.html">
+                  <input type="checkbox" id="checkbox"/>
+                  <label for="checkbox" id="checkbox">
+                    <p>Declaro que li e concordo com os <span>Termos e Condições</span>  e com a <span>Política de Privacidade</span>  da escola Estrela do Amanhã. </p>
+                    <span class="icon-checkbox"></span>
+                  </label>
+                </div>
+              
+            </div>
+          </section>
+
+           <section class="grid-buttom gap-1">
+              <button class="btn-primary">Salvar respostas</button>
+              <button class="btn-seconday">Fazer matrícula</button>
+           </section>
+
+
+        </form>
+      </div>
+
+      <div class="only-desktop">
+        <header class="grid gap-0.5">
+          <div class="flex items-center gap-0.5"> 
+            <img src="./assets/ilustration-icons/Frame 48095957.svg" alt="" />
+            <p>Estrelas do Amanhã</p>
+          </div>
+
+          <div class="grid gap-0.5">
+            <h1>Porque cada momento de <span>aprendizado</span> conta</h1>
+            <p>
+              Inscreva seu filho em nossa escola e veja-o florescer em um
+              ambiente acolhedor, seguro e estimulante.
+            </p>
+          </div>
+        </header>
+        <img src="./assets/Illustration.png" alt="" />
+      </div>
+    </div>
+  </body>
+</html>

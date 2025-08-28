@@ -1,0 +1,37 @@
+@media (width >= 80em){
+
+    header{
+        padding-top: var(--py-lg);
+        padding-bottom: 2rem;
+        
+        & div:nth-child(1) p {
+            font-size: 1.25rem;
+            line-height: 1;
+            font-weight: 400;
+            color: var(--text-primary);
+            font-family: Schoolbell;
+        }
+
+        & div h1{
+            font-size: 2.5rem;
+            line-height: 1.25;
+            font-weight: 600;
+            font-family: Poppins;
+
+            & span{
+                color: var(--text-highlight);
+            }
+
+        }
+
+        & div:nth-child(2) p {
+            font-size: var(--fs-md);
+            line-height: 1.5;
+            font-weight: 400;
+            font-family: Poppins;
+            color: var(--text-secondary);
+        }
+
+    }
+
+}
